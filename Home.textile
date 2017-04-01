@@ -3,6 +3,24 @@ Welcome to the imooc wiki!
 进度
 完成路由，渲染对应页面信息（列表页，详情页，后台录入页等），基本的数据库存储（shema,model），对几部电影进行了信息的录入和展示
 待完成用户身份的登录注册和登出功能，包括密码的加密，用户密码校验，使用session保存用户的登录信息，以及如何长久保存。
+
+－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－－
+昨天强行关机导致mongod死锁了
+报错：create a lock file on a read-only directory: /data/db, terminating
+解决： sudo chown -R `id -u` /data/db
+然后。。
+mongod启动
+mongod --dbpath /data/db
+成功
+－－－－－－－－－－－－－－－－－－－－－－－－－－－
+
+
+
+
+
+
+
+
 参考资料
 . . . . . . . . . 1.jade 前端模版语言
 . . . . . . . . .  http://blog.jayself.com/2014/07/28/Jade/
