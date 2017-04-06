@@ -16,7 +16,18 @@ mongod --dbpath /data/db
 
 今晚提交代码，忘记把新增的目录加进去了。。。
 
+－－－－－－－－－－－－－－－－－－－－－－－－
+今天处理了一下两个问题
+1.权限管理
+在需要权限的页面请求，使用中间件，对用户身份进行审查。
+app.get('/admin/userList', User.signinRequired, User.adminRequired, User.list)
+数据库写入数据,(不好使。。moogo存上去了，可是浏览器没取出来这条数据)
+db.books.update( {  "_id": ObjectId("58e5f8e318e1f521666862ce") }, { $set: { role:51 } } )
 
+2.评论
+增加评论的shemas和model 数据库内容。
+content评论内容，movie评论电影。from评论人,to回复人。
+使用objectId标记。movie: {type:objectId, res:’Movie'}
 
 
 
